@@ -104,11 +104,12 @@ Thường có nhiều sự thẩm định được thực hiện: Tự động h
 
 Ví dụ về 1 kịch bản sơ sài:
 
-BƯỚC  |	INPUT	                             |  KẾT QUẢ MONG ĐỢI	       |PASS
-1     |	Chạy Scribble	                     |  Menu thư mục hiện lên	       |
-2     |	Mở 1 file với 1 danh sách đã sắp xếp |	Menu hiện lên	               |
-3     |	Thêm 1 item vào danh sách	     |  Hộp item hiện lên	       |
-4     |	Thêm 2 item vào danh sách	     |  2 item được thêm theo thứ tự   |	
+| BƯỚC |                 INPUT                | KẾT QUẢ MONG ĐỢI      | PASS |
+|------|:------------------------------------:|-----------------------|------|
+|   1  | Chạy Scribble                        | Menu thư mục hiện lên |      |
+|   2  | Mở 1 file với 1 danh sách đã sắp xếp | Menu hiện lên         |      |
+|   3  | Thêm 1 item vào danh sách            | Hộp item hiện lên     |      |
+|   4  | Thêm 2 item vào danh sách            |                       |      |	
 
 
 

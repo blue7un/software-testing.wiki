@@ -127,11 +127,11 @@ Ví dụ về 1 kịch bản sơ sài:
 -	Những ca kiểm thử không thích hợp cho việc tự động hóa sẽ làm hỏng nó.
 
 #### 2 - Kiểm soát sự duy trì:
--	Thường xuyên lược bỏ những thứ đã vô dụng, không cần thiết hay bị lỗi. Thử thách bản thân với những thứ mới.
+-	Thường xuyên lược bỏ những thứ đã vô dụng, không cần thiết hay bị lỗi. Bổ sung các test mới sau khi có sự thay đổi.
 -	Tính toán chi phí và lợi ích ( kiểm soát chi phí duy trì..)
 
 #### 3 - Đầu tư:
--	Đóng góp và duy trì nguồn tài nguyên (???)
+-	Đảm bảo và duy trì nguồn tài nguyên (???)
 -	Viết script (???)
 
 #### 4 - Những ca kiểm thử có thể tự động hóa:
@@ -143,12 +143,11 @@ Ví dụ về 1 kịch bản sơ sài:
 -	Không chạy thường xuyên 
 -	Không quan trọng
 -	Kiểm thử về trải nghiệm người dùng
--	Một số tiêu chí đặc biệt của những ứng dụng đa phương tiện
+-	Một số khía cạnh đặc biệt của những ứng dụng đa phương tiện
 
 ##Kết luận: 
 Có rất nhiều kiểu test hỗ trợ cho việc kiểm thử, bao phủ tất cả những khu vực trong vòng đời phần mềm
 Kiểm thử tự động đòi hỏi việc lên kế hoạch, xác định mục tiêu và sử dụng 1 cách hiệu quả nhất.
-
 
 
 

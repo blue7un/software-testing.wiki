@@ -89,6 +89,7 @@ Thường có nhiều sự thẩm định được thực hiện: Tự động h
 #### 1 - Nỗ lực để tự động hóa:
 -	Nỗ lực để tự động hóa 1 ca kiểm thử là vô cùng đa dạng ( thường thì sẽ khó khăn bằng  từ 2 đến 10 lần 1 ca kiểm thử bằng tay)
 -	Và điều này còn phụ thuộc vào: Công cụ, kỹ năng, môi trường và phần mềm được test. Và 1 tiến trình  kiểm thử bằng tay đã  có sẵn (???) : kiểm thử bằng tay không kịch bản, kiểm thử bằng tay có kịch bản mơ hồ, kiểm thử bằng tay có kịch bản chi tiết.
+
 #### 2 - Kiểm thử bằng tay không kịch bản:
 	Bước 1: Xác định điều kiện để test ( bằng cách tính đến mọi trường hợp)
 	Bước 2: Nghĩ đến những input cụ thể
@@ -123,16 +124,20 @@ BƯỚC  |	INPUT	                             |  KẾT QUẢ MONG ĐỢI	       
 -	Bộ test càng lớn thì chi phí duy trì càng lớn ( Nỗ lực đển duy trì càng ngày càng tích tụ lại nhưng lợi nhuận thì không)
 -	Mỗi bộ test có 1 vòng đời nhất định của nó ( khi có 1 vài tester cũ ra đi, người mới chuyển đến, bộ test càng ngày càng lớn và không ai biết tất cả chúng làm gì cả, họ cũng không dám bỏ nó đi vì sợ gây ảnh hưởng)
 -	Những ca kiểm thử không thích hợp cho việc tự động hóa sẽ làm hỏng nó.
+
 #### 2 - Kiểm soát sự duy trì:
 -	Thường xuyên lược bỏ những thứ đã vô dụng, không cần thiết hay bị lỗi. Thử thách bản thân với những thứ mới.
 -	Tính toán chi phí và lợi ích ( kiểm soát chi phí duy trì..)
+
 #### 3 - Đầu tư:
 -	Đóng góp và duy trì nguồn tài nguyên (???)
 -	Viết script (???)
+
 #### 4 - Những ca kiểm thử có thể tự động hóa:
 -	Phải chạy nhiều lần ( Kiểm thử hồi quy và mundane???)
 -	Chi phí cao khi thực hiện bằng tay (tốn thời gian, không đủ năng lực để test (multi-user test) )
 -	Phức tạp khi thực hiện bằng tay (phức tạp về cách thực hiện cũng như thời gian)
+
 #### 5 - Những ca kiểm thử không được tự động hóa:
 -	Không chạy thường xuyên 
 -	Không quan trọng

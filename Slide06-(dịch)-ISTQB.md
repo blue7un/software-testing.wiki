@@ -65,7 +65,7 @@ Mô tả các công cụ:
 
  
 
-##Why captured/replay is not test automation?
+## Why captured/replay is not test automation?
 #### 1-	Ưu điểm của việc ghi lại kiểm thử bằng tay
 Tổng hợp lại được những gì người kiểm thử đã làm
 Tạo ra được kịch bản chi tiết
@@ -76,7 +76,8 @@ Khó hiểu
 -	Bảo trì cần biết nhiều thông tin chi tiết hơn.
 Không phù hợp với sự thay đổi của phần mềm.
 -	Thay đổi giao diện đơn giản có thể ảnh hưởng tới các kịch bản 
-Không bao gồm thẩm định
+Không bao gồm thẩm định.
+
 #### 3-	Tự động thẩm định 
 Có rất nhiều lựa chọn để được thực hiện: thực thi trực tiếp hay gián tiếp, so sánh ít hay nhiều, khả năng thay đổi hay khả năng tìm lỗi hiệu quả 
 Kịch bản có thể sớm trở nên phức tạp: Dễ thay đổi, khó duy trì 

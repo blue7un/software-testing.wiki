@@ -24,14 +24,17 @@ Lưu lại các tổ hợp phím và phản hồi.
 -	Dựa theo giao diện
 Mô phỏng tương tác người dùng cho các ứng dụng, nắm bắt di chuyển chuột, vị trí nhấp chuột, đầu vào bàn phím 
 Chụp ảnh màn hình, nhân vật và các trạng thái.
+
 #### 6-	Công cụ so sánh
 Phát hiện sự khác biệt giữa kết quả kiểm thử thực tế và dự kiến 
 Công cụ kiểm thử bình thường bao gồm cả công cụ so sánh.
 Công cụ so sánh độc lập cho CSDL và các files.
+
 #### 7-	Khai thác kiểm thử và trình điều khiển
 Sử dụng kiểm thử với các phần mềm chưa có giao diện người dùng.
 Hỗ trợ kiểm thử tự động nhóm hoặc so sánh.
 Môi trường mô phỏng cho kiểm thử.
+
 #### 8-	Kiểm thử hiệu năng
 -	Load generation: 
 Có thể thông qua giao diện người dung hoặc kiểm thử thử nghiệm.
